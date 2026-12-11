@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.4.0",
+  "version": "0.5.0",
   "locale": "ko-KR",
   "packs": [
     {
@@ -126,7 +126,30 @@
         "지라",
         "깃허브",
         "피그마",
-        "TC"
+        "TC",
+        "리그레션 테스트",
+        "리그레이션 테스트"
+      ],
+      "equivalences": [
+        {
+          "preferred": "회귀 테스트",
+          "variants": [
+            "리그레션 테스트",
+            "리그레이션 테스트"
+          ]
+        },
+        {
+          "preferred": "테스트 케이스",
+          "variants": [
+            "TC"
+          ]
+        },
+        {
+          "preferred": "초대",
+          "variants": [
+            "인비"
+          ]
+        }
       ]
     },
     {
