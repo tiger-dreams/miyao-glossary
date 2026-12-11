@@ -5,7 +5,7 @@
 | 세트 | 대상 | 예시 |
 | --- | --- | --- |
 | `office-worker` | 회사원 · 직장인 | 인수인계, 티켓, LLM, 슬랙, 인비, TC |
-| `university-student` | 대학생 | 수강 정정, 졸업 요건, 예상 문제 |
+| `university-student` | 대학생 | 수강 정정, LMS, 루브릭, 피어리뷰, 에타, APA 인용 |
 
 [최신 용어집 JSON 받기](https://github.com/tiger-dreams/miyao-glossary/releases/latest/download/miyao-glossary-ko.json) · [릴리즈 기록](https://github.com/tiger-dreams/miyao-glossary/releases)
 
