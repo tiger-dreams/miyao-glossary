@@ -4,7 +4,7 @@
 
 | 세트 | 대상 | 예시 |
 | --- | --- | --- |
-| `office-worker` | 회사원 · 직장인 | 인수인계, 결재, 티켓, 스프린트, LLM, 에이전트 |
+| `office-worker` | 회사원 · 직장인 | 인수인계, 티켓, LLM, 슬랙, 인비, TC |
 | `university-student` | 대학생 | 수강 정정, 졸업 요건, 예상 문제 |
 
 [최신 용어집 JSON 받기](https://github.com/tiger-dreams/miyao-glossary/releases/latest/download/miyao-glossary-ko.json) · [릴리즈 기록](https://github.com/tiger-dreams/miyao-glossary/releases)
@@ -16,7 +16,7 @@
 - `packs[].terms[]`는 음성 인식에 전달할 표기 힌트입니다. 인식 결과를 강제로 바꾸는 규칙이 아닙니다.
 - `manifest.json`은 배포 파일 이름, 버전 및 SHA-256을 담습니다. 특정 버전에 고정하려면 버전별 릴리즈 자산을 사용하세요.
 
-앱 코드, 개인이 추가한 용어, 회의 자료는 이 저장소에 포함하지 않습니다. 특정 제품명, 사내 용어, VoIP·WebRTC 같은 분야별 전문 용어는 기본 데이터에 넣지 않습니다.
+앱 코드, 개인이 추가한 용어, 회의 자료는 이 저장소에 포함하지 않습니다. 널리 쓰이는 공개 협업 서비스명은 포함하되, 사내 서비스명·프로젝트명이나 VoIP·WebRTC 같은 분야별 전문어는 기본 데이터에 넣지 않습니다.
 
 ## 개선 제안
 
