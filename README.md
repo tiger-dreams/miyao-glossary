@@ -1,10 +1,10 @@
 # Miyao Glossary · 미야오 기본 용어집
 
-미야오의 한국어 받아쓰기에 쓸 공개 기본 용어집 데이터입니다. 두 세트로 구성합니다. 회사원 세트에는 직군 공통 업무와 IT 협업에서 함께 쓰는 말이 들어 있습니다.
+미야오의 한국어 받아쓰기에 쓸 공개 기본 용어집 데이터입니다. 두 세트로 구성합니다. 회사원 세트에는 직군 공통 업무와 IT 협업과 AI 활용에서 함께 쓰는 말이 들어 있습니다.
 
 | 세트 | 대상 | 예시 |
 | --- | --- | --- |
-| `office-worker` | 회사원 · 직장인 | 인수인계, 결재, 티켓, 스프린트 |
+| `office-worker` | 회사원 · 직장인 | 인수인계, 결재, 티켓, 스프린트, LLM, 에이전트 |
 | `university-student` | 대학생 | 수강 정정, 졸업 요건, 예상 문제 |
 
 [최신 용어집 JSON 받기](https://github.com/tiger-dreams/miyao-glossary/releases/latest/download/miyao-glossary-ko.json) · [릴리즈 기록](https://github.com/tiger-dreams/miyao-glossary/releases)
