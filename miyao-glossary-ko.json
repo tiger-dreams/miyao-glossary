@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.5.0",
+  "version": "0.6.0",
   "locale": "ko-KR",
   "packs": [
     {
@@ -128,7 +128,12 @@
         "피그마",
         "TC",
         "리그레션 테스트",
-        "리그레이션 테스트"
+        "리그레이션 테스트",
+        "회고",
+        "레트로스펙티브",
+        "레트로",
+        "retrospective",
+        "retro"
       ],
       "equivalences": [
         {
@@ -148,6 +153,15 @@
           "preferred": "초대",
           "variants": [
             "인비"
+          ]
+        },
+        {
+          "preferred": "회고",
+          "variants": [
+            "레트로스펙티브",
+            "레트로",
+            "retrospective",
+            "retro"
           ]
         }
       ]
